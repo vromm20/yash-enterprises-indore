@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yash Enterprises Indore | Security, Bouncers, Housekeeping &amp; Facility Management</title>
+  <meta name="description" content="M/s. Yash Enterprises Indore — PSARA Licensed, ISO Certified & GeM Registered provider of Security Guards, VIP Bouncers, Housekeeping, Hospital/Hotel Staff, Horticulture & Mechanized Cleaning across Indore & M.P. Requirement-based & negotiable terms." />
+
+  <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Theme Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B132B',
+            'obsidian-light': '#16213E',
+            crimson: '#C81E2B',
+            'crimson-bright': '#E11D48',
+            amber: '#F59E0B',
+            slateLight: '#F8FAFC',
+          },
+          fontFamily: {
+            display: ['Outfit', 'system-ui', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'card': '0 6px 24px -6px rgba(11, 19, 43, 0.08)',
+            'elevated': '0 18px 40px -12px rgba(11, 19, 43, 0.20)',
+            'crimson-glow': '0 10px 28px -6px rgba(200, 30, 43, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="bg-white text-obsidian font-sans antialiased selection:bg-crimson/15 selection:text-crimson overflow-x-hidden pb-24 lg:pb-0">
+
+  <!-- =====================================================================
+       1. STICKY NAVIGATION BAR
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-lg border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Geometric Y A S H Letterhead Brand Mark -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="flex flex-col items-start">
+            <div class="flex items-center gap-1" aria-hidden="true">
+              <span class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center rounded-md bg-crimson text-white font-display text-xs sm:text-sm font-black shadow-sm">Y</span>
+              <span class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center rounded-md bg-obsidian text-white font-display text-xs sm:text-sm font-black shadow-sm">A</span>
+              <span class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center rounded-md bg-crimson text-white font-display text-xs sm:text-sm font-black shadow-sm">S</span>
+              <span class="w-6 h-6 sm:w-7 sm:h-7 flex items-center justify-center rounded-md bg-obsidian text-white font-display text-xs sm:text-sm font-black shadow-sm">H</span>
+            </div>
+            <span class="font-display text-[10px] sm:text-[11px] font-extrabold tracking-[0.26em] text-obsidian group-hover:text-crimson transition-colors mt-1 leading-none">
+              ENTERPRISES
+            </span>
+          </div>
+          <div class="hidden sm:flex flex-col border-l border-slate-200 pl-3">
+            <span class="text-xs font-extrabold text-obsidian leading-tight">Indore (M.P.)</span>
+            <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Manpower &bull; Security &bull; Cleaning</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-slate-700">
+          <a href="#services" class="hover:text-crimson transition-colors">Services</a>
+          <a href="#showcase" class="hover:text-crimson transition-colors">Showcase</a>
+          <a href="#machines" class="hover:text-crimson transition-colors">Machines</a>
+          <a href="#clients" class="hover:text-crimson transition-colors">Clients</a>
+          <a href="#reviews" class="hover:text-crimson transition-colors">Reviews</a>
+          <a href="#credentials" class="hover:text-crimson transition-colors">Credentials</a>
+        </nav>
+
+        <!-- Desktop Crimson CTA -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="#inquiry"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-crimson text-white text-sm font-bold shadow-crimson-glow hover:bg-crimson-bright transition-all active:scale-95">
+            <span>Get Custom Quote</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false"
+          class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-obsidian hover:bg-slate-100 transition-colors focus:outline-none focus:ring-2 focus:ring-crimson">
+          <svg id="menu-open-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 shadow-elevated">
+      <div class="px-4 pt-3 pb-5 space-y-1">
+        <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-obsidian hover:bg-slateLight">Services</a>
+        <a href="#showcase" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-obsidian hover:bg-slateLight">Operations Showcase</a>
+        <a href="#machines" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-obsidian hover:bg-slateLight">Machines &amp; Fleet</a>
+        <a href="#clients" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-obsidian hover:bg-slateLight">Clients</a>
+        <a href="#reviews" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-obsidian hover:bg-slateLight">Reviews</a>
+        <a href="#credentials" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-obsidian hover:bg-slateLight">Credentials</a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-obsidian hover:bg-slateLight">Contact &amp; FAQ</a>
+        <div class="pt-2">
+          <a href="#inquiry"
+            class="mobile-nav-link block w-full text-center px-5 py-3.5 rounded-xl bg-crimson text-white font-bold shadow-crimson-glow">
+            Get Custom Quote &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         2. HIGH-IMPACT HERO SECTION
+         ===================================================================== -->
+    <section id="home" class="relative bg-obsidian text-white overflow-hidden pt-12 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+      <!-- Subtle Gradient Mesh -->
+      <div class="pointer-events-none absolute -top-28 -right-28 w-[30rem] h-[30rem] rounded-full bg-crimson/25 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-28 -left-28 w-[28rem] h-[28rem] rounded-full bg-amber/15 blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="max-w-4xl space-y-6">
+          <!-- Eyebrow Badge -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs sm:text-sm font-semibold text-amber">
+            <span class="w-2.5 h-2.5 rounded-full bg-crimson-bright animate-pulse"></span>
+            <span>PSARA Licensed &bull; ISO Certified &bull; 100% Police-Verified Staff &bull; Indore, M.P.</span>
+          </div>
+
+          <!-- Bold Headline -->
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] text-white">
+            Trusted Manpower, Security &amp; <span class="text-crimson-bright">Mechanized Housekeeping</span> Across Indore
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+            Skilled &amp; unskilled manpower, licensed armed &amp; unarmed security guards, VIP bouncers, hospital &amp; hotel staff, and modern mechanized cleaning—tailored to your exact site requirements with flexible, negotiable terms as per Govt. norms.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            <a href="#inquiry"
+              class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-crimson text-white font-bold shadow-crimson-glow hover:bg-crimson-bright transition-all active:scale-95">
+              <span>Request Requirement Quote</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="https://wa.me/919981688471?text=Hello%20Yash%20Enterprises%20Indore%2C%20I%20would%20like%20to%20discuss%20our%20staffing%20%2F%20security%20%2F%20housekeeping%20requirements."
+              target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-emerald-600 text-white font-bold hover:bg-emerald-500 transition-all active:scale-95 shadow-md">
+              <span>WhatsApp Directly</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4 Key Trust Stats Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12 pt-10 border-t border-white/15">
+          <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="font-display text-xl sm:text-2xl font-black text-white">45+ Active Clients</p>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">Hospitals, Auto &amp; Corporates</p>
+          </div>
+          <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="font-display text-xl sm:text-2xl font-black text-amber">24/7</p>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">Field Supervision &amp; Audits</p>
+          </div>
+          <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="font-display text-xl sm:text-2xl font-black text-emerald-400">100% Govt. Compliant</p>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">PSARA, PF, ESIC, ISO &amp; GST</p>
+          </div>
+          <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="font-display text-xl sm:text-2xl font-black text-white">Flexible &amp; Negotiable</p>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">Requirement-Based Terms</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. INTERACTIVE SERVICES DIRECTORY (NO FIXED PRICES)
+         ===================================================================== -->
+    <section id="services" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-3">
+          <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-crimson">Core Divisions</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-obsidian">
+            Requirement-Based Staffing &amp; Facility Services
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Every deployment is tailored to your site's shift structure and headcount. Select any service below to auto-fill our custom inquiry form.
+          </p>
+        </div>
+
+        <!-- Filterable Service Tabs -->
+        <div id="service-filters" class="flex flex-wrap items-center justify-center gap-2.5 mt-9">
+          <button type="button" data-service-filter="All" class="service-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-crimson text-white shadow-crimson-glow">
+            All
+          </button>
+          <button type="button" data-service-filter="Security & Bouncers" class="service-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-slateLight text-slate-700 border border-slate-200 hover:bg-slate-100">
+            Security &amp; Bouncers
+          </button>
+          <button type="button" data-service-filter="Housekeeping & Manpower" class="service-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-slateLight text-slate-700 border border-slate-200 hover:bg-slate-100">
+            Housekeeping &amp; Manpower
+          </button>
+          <button type="button" data-service-filter="Hospital & Hotel" class="service-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-slateLight text-slate-700 border border-slate-200 hover:bg-slate-100">
+            Hospital &amp; Hotel
+          </button>
+          <button type="button" data-service-filter="Horticulture" class="service-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-slateLight text-slate-700 border border-slate-200 hover:bg-slate-100">
+            Horticulture
+          </button>
+        </div>
+
+        <!-- Services Grid -->
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. VISUAL OPERATIONS SHOWCASE GALLERY (WITH CUSTOM SVG FALLBACKS)
+         ===================================================================== -->
+    <section id="showcase" class="py-16 sm:py-24 bg-slateLight border-t border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-3">
+          <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-crimson">Operations Showcase</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-obsidian">
+            Our Uniformed Teams &amp; Mechanized Fleet
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Disciplined, police-verified personnel and industrial Roots cleaning equipment deployed across Indore and Madhya Pradesh.
+          </p>
+        </div>
+
+        <!-- 6-Card Visual Showcase Grid -->
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-11">
+          <!-- Rendered via JS with local ./images/*.png & styled SVG/CSS fallback -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. MECHANIZED CLEANING MACHINES & JANITORIAL EQUIPMENT CATALOG
+         ===================================================================== -->
+    <section id="machines" class="py-16 sm:py-24 bg-obsidian text-white relative overflow-hidden">
+      <div class="pointer-events-none absolute top-0 right-0 w-96 h-96 rounded-full bg-crimson/15 blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="text-center max-w-3xl mx-auto space-y-3">
+          <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-amber">Industrial Equipment Fleet</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-white">
+            Mechanized Cleaning Machines &amp; Janitorial Catalog
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base">
+            We deploy commercial-grade Roots scrubber driers, ride-on sweepers, backpack vacuums, chemical-free steam cleaners, and certified janitorial supplies.
+          </p>
+        </div>
+
+        <!-- Filterable Machine Tabs -->
+        <div id="machine-filters" class="flex flex-wrap items-center justify-center gap-2.5 mt-9">
+          <button type="button" data-machine-filter="Scrubber Driers" class="machine-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-amber text-obsidian shadow-md">
+            Scrubber Driers
+          </button>
+          <button type="button" data-machine-filter="Industrial Sweepers" class="machine-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-white/10 text-slate-200 border border-white/15 hover:bg-white/20">
+            Industrial Sweepers
+          </button>
+          <button type="button" data-machine-filter="Vacuums & Single Disc" class="machine-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-white/10 text-slate-200 border border-white/15 hover:bg-white/20">
+            Vacuums &amp; Single Disc
+          </button>
+          <button type="button" data-machine-filter="Janitorial & Chemicals" class="machine-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-white/10 text-slate-200 border border-white/15 hover:bg-white/20">
+            Janitorial &amp; Chemicals
+          </button>
+        </div>
+
+        <!-- Machines Grid -->
+        <div id="machines-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. WHY YASH ENTERPRISES (TRAINING, QUALITY & 24/7 FIELD SUPERVISION)
+         ===================================================================== -->
+    <section id="why-us" class="py-16 sm:py-24 bg-slateLight border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl space-y-3">
+          <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-crimson">Operational Excellence</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-obsidian">
+            Why Choose Yash Enterprises Indore?
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Every guard, bouncer, housekeeper, and technician is backed by strict hiring norms, structured R&amp;T training, and round-the-clock field oversight.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-card hover:-translate-y-1 transition-transform">
+            <div class="w-12 h-12 rounded-xl bg-crimson/10 text-crimson flex items-center justify-center font-display font-black text-lg mb-4">01</div>
+            <h3 class="font-display text-lg font-extrabold text-obsidian">Strict Recruitment Norms</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Security staff are minimum 5'6"+, matriculate, medically fit, and 100% police-verified with complete ID and antecedent documentation.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-card hover:-translate-y-1 transition-transform">
+            <div class="w-12 h-12 rounded-xl bg-crimson/10 text-crimson flex items-center justify-center font-display font-black text-lg mb-4">02</div>
+            <h3 class="font-display text-lg font-extrabold text-obsidian">Comprehensive R&amp;T Training</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Seasoned R&amp;T Officers train staff in Fire Fighting, First Aid, Drill, Mob Handling, Vigilance, Documentation, and Emergency Mock Drills.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-card hover:-translate-y-1 transition-transform">
+            <div class="w-12 h-12 rounded-xl bg-crimson/10 text-crimson flex items-center justify-center font-display font-black text-lg mb-4">03</div>
+            <h3 class="font-display text-lg font-extrabold text-obsidian">24/7 Field Inspections</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Our 24/7 Field Supervision Team conducts unannounced day and night site checks to audit post alertness, uniforms, and activity logs.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-card hover:-translate-y-1 transition-transform">
+            <div class="w-12 h-12 rounded-xl bg-crimson/10 text-crimson flex items-center justify-center font-display font-black text-lg mb-4">04</div>
+            <h3 class="font-display text-lg font-extrabold text-obsidian">Quarterly Client Reviews</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Deployment performance is formally reviewed every 3 months with client leadership to ensure continuous improvement and complete satisfaction.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. TRUSTED CLIENT PORTFOLIO
+         ===================================================================== -->
+    <section id="clients" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-3">
+          <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-crimson">Trusted Clientele</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-obsidian">
+            Serving Leading Organizations Across M.P.
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Long-term staffing and facility management partner for premier hospitals, auto showrooms, corporates, colleges, hotels, and townships.
+          </p>
+        </div>
+
+        <!-- Client Filter Tabs -->
+        <div id="client-filters" class="flex flex-wrap items-center justify-center gap-2.5 mt-9">
+          <button type="button" data-client-filter="Hospitals" class="client-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-obsidian text-white shadow-sm">
+            Hospitals
+          </button>
+          <button type="button" data-client-filter="Corporates & Auto" class="client-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-slateLight text-slate-700 border border-slate-200 hover:bg-slate-100">
+            Corporates &amp; Auto
+          </button>
+          <button type="button" data-client-filter="Schools & Colleges" class="client-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-slateLight text-slate-700 border border-slate-200 hover:bg-slate-100">
+            Schools &amp; Colleges
+          </button>
+          <button type="button" data-client-filter="Hotels & Townships" class="client-filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-slateLight text-slate-700 border border-slate-200 hover:bg-slate-100">
+            Hotels &amp; Townships
+          </button>
+        </div>
+
+        <!-- Clients Grid -->
+        <div id="clients-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mt-9">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. CLIENT REVIEWS & FEEDBACK SECTION
+         ===================================================================== -->
+    <section id="reviews" class="py-16 sm:py-24 bg-slateLight border-t border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="max-w-2xl space-y-3">
+            <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-crimson">Client Feedback</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-black text-obsidian">
+              What Our Indore Clients Say
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Built on punctuality, uniformed discipline, 24/7 field supervision, and fair, negotiable contract terms.
+            </p>
+          </div>
+          <a href="https://wa.me/919981688471?text=Hello%20Yash%20Enterprises%20Indore%2C%20I%20would%20like%20to%20share%20a%20review%20about%20your%20services%3A%20"
+            target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 text-white text-sm font-bold hover:bg-emerald-500 transition-all shadow-md shrink-0 active:scale-95">
+            <span>Share Your Review on WhatsApp</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+          <!-- Review 1 -->
+          <article class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-amber text-base" aria-label="5 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed mt-4">
+                "Yash Enterprises manages our hospital housekeeping, ward staff, and gate security with impressive discipline. Their field supervisors conduct regular night checks, and the team always arrives in crisp uniforms with full police verification."
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-slate-100">
+              <p class="font-display text-sm font-extrabold text-obsidian">Hospital Administration</p>
+              <p class="text-xs text-slate-500 mt-0.5">Multi-Specialty Healthcare Facility, Indore</p>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-amber text-base" aria-label="5 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed mt-4">
+                "Finding reliable showroom security and mechanized floor cleaning under one roof saved us enormous time. Their contract terms were transparent and negotiable based on our exact shift needs, with zero compliance headaches."
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-slate-100">
+              <p class="font-display text-sm font-extrabold text-obsidian">Operations Manager</p>
+              <p class="text-xs text-slate-500 mt-0.5">Automotive Dealership Group, Indore</p>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-amber text-base" aria-label="5 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed mt-4">
+                "We hired their 24/7 security guards, gardeners, and housekeeping staff for our residential township. Relief staff is arranged immediately whenever needed, and their quarterly review meetings keep service quality consistently high."
+              </p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-slate-100">
+              <p class="font-display text-sm font-extrabold text-obsidian">Township Management Committee</p>
+              <p class="text-xs text-slate-500 mt-0.5">Residential Society, Indore (M.P.)</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         9. GOVERNMENT COMPLIANCE & CERTIFICATIONS STRIP
+         ===================================================================== -->
+    <section id="credentials" class="py-16 sm:py-20 bg-obsidian text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-amber">100% Statutory Compliance</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-2">
+              Government Licenses &amp; Certifications
+            </h2>
+          </div>
+          <p class="text-sm text-slate-300 max-w-md">
+            Fully registered under Madhya Pradesh and Central Government norms for seamless corporate, hospital, and government onboarding.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber">PSARA License</p>
+            <p class="font-mono text-sm font-semibold text-white mt-1.5 break-all">PSA/L/78/MP/2025/JUL/3/1320</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber">MSME / Udyam</p>
+            <p class="font-mono text-sm font-semibold text-white mt-1.5 break-all">UDYAM-MP-23-0085867</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber">Labour License</p>
+            <p class="font-mono text-sm font-semibold text-white mt-1.5 break-all">IND0250126CC001286</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber">GSTIN</p>
+            <p class="font-mono text-sm font-semibold text-white mt-1.5 break-all">23AZYPM9889N1ZU</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber">ISO Certified</p>
+            <p class="font-mono text-sm font-semibold text-white mt-1.5 break-all">AVFS6121Q45</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber">ESIC Registered</p>
+            <p class="font-mono text-sm font-semibold text-white mt-1.5 break-all">18000465820000999</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber">PF Registered</p>
+            <p class="font-mono text-sm font-semibold text-white mt-1.5 break-all">IND0230323SE013857</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-amber/40 transition-colors">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber">GeM Portal ID</p>
+            <p class="font-mono text-sm font-semibold text-white mt-1.5 break-all">W08M20941916685</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         10. REQUIREMENT-BASED INQUIRY FORM (NO PRICES — NEGOTIABLE QUOTE)
+         ===================================================================== -->
+    <section id="inquiry" class="py-16 sm:py-24 bg-slateLight">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+          <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-crimson">Custom Proposal</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-obsidian">
+            Request Your Custom Requirement Quote
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Share your staffing, security, or mechanized cleaning needs below and send them directly via WhatsApp, SMS, or Email.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-elevated overflow-hidden">
+          <!-- Requirement-Based & Negotiable Banner -->
+          <div class="bg-obsidian text-white px-6 py-4 sm:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800">
+            <div class="flex items-center gap-2.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-amber shrink-0"></span>
+              <p class="text-xs sm:text-sm font-bold text-white">
+                100% Requirement-Based &amp; Negotiable Pricing — Tailored proposals as per M.P. Govt. norms.
+              </p>
+            </div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber shrink-0">Fast Response</span>
+          </div>
+
+          <!-- Inquiry Form -->
+          <form id="inquiry-form" novalidate class="p-6 sm:p-8 space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="f-name" class="block text-sm font-bold text-obsidian mb-1.5">Full Name / Contact Person <span class="text-crimson">*</span></label>
+                <input type="text" id="f-name" required placeholder="e.g., Rajesh Sharma"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all" />
+                <p id="err-name" class="hidden text-xs text-crimson font-semibold mt-1">Please enter your full name.</p>
+              </div>
+
+              <div>
+                <label for="f-company" class="block text-sm font-bold text-obsidian mb-1.5">Company / Site Name <span class="text-crimson">*</span></label>
+                <input type="text" id="f-company" required placeholder="e.g., Apex Hospital / Prestige Tower"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all" />
+                <p id="err-company" class="hidden text-xs text-crimson font-semibold mt-1">Please enter your company or site name.</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="f-phone" class="block text-sm font-bold text-obsidian mb-1.5">Phone / WhatsApp Number <span class="text-crimson">*</span></label>
+                <input type="tel" id="f-phone" required placeholder="e.g., 99816 88471"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all" />
+                <p id="err-phone" class="hidden text-xs text-crimson font-semibold mt-1">Please enter a valid 10-digit phone number.</p>
+              </div>
+
+              <div>
+                <label for="f-facility" class="block text-sm font-bold text-obsidian mb-1.5">Facility Type</label>
+                <select id="f-facility" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all">
+                  <option value="Hospital">Hospital / Healthcare</option>
+                  <option value="Corporate Office">Corporate Office</option>
+                  <option value="Auto Showroom">Auto Showroom / Dealership</option>
+                  <option value="Hotel & Restaurant">Hotel &amp; Restaurant</option>
+                  <option value="School & College">School &amp; College</option>
+                  <option value="Residential Township">Residential Township / Society</option>
+                  <option value="Factory & Warehouse">Factory &amp; Warehouse</option>
+                  <option value="Event">Event / VIP Gathering</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+              <div>
+                <label for="f-service" class="block text-sm font-bold text-obsidian mb-1.5">Service Category</label>
+                <select id="f-service" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all">
+                  <option value="Armed Gunmen (Licensed)">Armed Gunmen (Licensed)</option>
+                  <option value="Unarmed Guards (Male/Female)">Unarmed Guards (Male/Female)</option>
+                  <option value="Event Bouncers & Dog Squad">Event Bouncers &amp; Dog Squad</option>
+                  <option value="Housekeepers & Utility Staff">Housekeepers &amp; Utility Staff</option>
+                  <option value="Hospital Staff (Ward, OT & ICU)">Hospital Staff (Ward, OT &amp; ICU)</option>
+                  <option value="Hotel, Pantry & Residence Staff">Hotel, Pantry &amp; Residence Staff</option>
+                  <option value="Industrial Labour, Loaders & Pickers">Industrial Labour, Loaders &amp; Pickers</option>
+                  <option value="Valet & Regular Drivers">Valet &amp; Regular Drivers</option>
+                  <option value="Horticultural & Mali Team">Horticultural &amp; Mali Team</option>
+                  <option value="Mechanized Cleaning & Machines">Mechanized Cleaning &amp; Machines</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="f-staff" class="block text-sm font-bold text-obsidian mb-1.5">Approximate Staff Required</label>
+                <select id="f-staff" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all">
+                  <option value="1–5 Staff">1–5 Staff</option>
+                  <option value="6–15 Staff">6–15 Staff</option>
+                  <option value="16–30 Staff">16–30 Staff</option>
+                  <option value="30+ Staff">30+ Staff</option>
+                  <option value="Custom Requirement (Mentioned in Notes)">Custom Requirement</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="f-shift" class="block text-sm font-bold text-obsidian mb-1.5">Shift Type</label>
+                <select id="f-shift" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all">
+                  <option value="8 Hours">8 Hours</option>
+                  <option value="12 Hours">12 Hours</option>
+                  <option value="24x7 Coverage">24x7 Coverage</option>
+                  <option value="Event / One-Time">Event / One-Time</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="f-location" class="block text-sm font-bold text-obsidian mb-1.5">Location in Indore / M.P.</label>
+                <input type="text" id="f-location" value="Indore (M.P.)" placeholder="e.g., Vijay Nagar / AB Road, Indore"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all" />
+              </div>
+
+              <div>
+                <label for="f-notes" class="block text-sm font-bold text-obsidian mb-1.5">Additional Requirements (Optional)</label>
+                <input type="text" id="f-notes" placeholder="e.g., Need 2 lady guards + 1 Roots scrubber machine"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slateLight text-obsidian text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-crimson focus:bg-white transition-all" />
+              </div>
+            </div>
+
+            <!-- 3 Direct Action Buttons -->
+            <div class="pt-3 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <button type="button" id="btn-send-whatsapp"
+                class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 text-white font-display font-extrabold text-sm shadow-md hover:bg-emerald-500 transition-all active:scale-95">
+                Send Inquiry on WhatsApp
+              </button>
+              <button type="button" id="btn-send-sms"
+                class="w-full py-3.5 px-5 rounded-xl bg-obsidian text-white font-display font-extrabold text-sm hover:bg-obsidian-light transition-all active:scale-95">
+                Send via SMS
+              </button>
+              <button type="button" id="btn-send-email"
+                class="w-full py-3.5 px-5 rounded-xl bg-white text-obsidian border-2 border-slate-300 font-display font-extrabold text-sm hover:border-crimson hover:text-crimson transition-all active:scale-95">
+                Send via Email
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         11. CONTACT, OFFICE LOCATION & FAQ ACCORDION
+         ===================================================================== -->
+    <section id="contact" class="py-16 sm:py-24 bg-white border-t border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <!-- Left: Contact & Office Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-crimson">Reach Us</p>
+              <h2 class="font-display text-3xl font-black text-obsidian mt-2">
+                Indore Head Office &amp; Direct Desk
+              </h2>
+              <p class="text-slate-600 text-sm mt-2">
+                Visit our office or call directly for site surveys, urgent staffing deployment, or custom tender discussions.
+              </p>
+            </div>
+
+            <div class="bg-slateLight rounded-3xl p-6 border border-slate-200 space-y-5">
+              <div>
+                <p class="text-xs font-extrabold uppercase tracking-wider text-crimson">Office Address</p>
+                <p id="office-address" class="text-sm font-bold text-obsidian mt-1.5 leading-relaxed">
+                  Shanti Sapphire 51, Shri Krishna Avenue, F3 Block, Indore (M.P.)
+                </p>
+                <div class="flex flex-wrap gap-2.5 mt-3">
+                  <button type="button" id="copy-address-btn"
+                    class="px-4 py-2 rounded-xl bg-obsidian text-white text-xs font-bold hover:bg-obsidian-light transition-colors">
+                    Copy Address
+                  </button>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Shanti+Sapphire+51+Shri+Krishna+Avenue+Indore+MP"
+                    target="_blank" rel="noopener noreferrer"
+                    class="px-4 py-2 rounded-xl bg-crimson text-white text-xs font-bold hover:bg-crimson-bright transition-colors">
+                    Open in Google Maps &rarr;
+                  </a>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-slate-200">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-crimson">Direct Phone Numbers</p>
+                <div class="flex flex-wrap gap-2.5 mt-2">
+                  <a href="tel:+919981688471" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-obsidian text-sm font-extrabold hover:border-crimson hover:text-crimson transition-colors">
+                    +91 99816 88471
+                  </a>
+                  <a href="tel:+918839688407" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-obsidian text-sm font-extrabold hover:border-crimson hover:text-crimson transition-colors">
+                    +91 88396 88407
+                  </a>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-slate-200">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-crimson">Official Email</p>
+                <a href="mailto:yashenterprises0731@gmail.com" class="inline-block mt-1 text-sm font-bold text-obsidian hover:text-crimson transition-colors break-all">
+                  yashenterprises0731@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: FAQ Accordion -->
+          <div class="lg:col-span-7 space-y-4">
+            <div>
+              <p class="text-xs uppercase tracking-[0.22em] font-extrabold text-crimson">Common Questions</p>
+              <h2 class="font-display text-3xl font-black text-obsidian mt-2">
+                Frequently Asked Questions
+              </h2>
+            </div>
+
+            <div id="faq-list" class="space-y-3 pt-2">
+              <!-- Populated via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       12. FOOTER + STICKY MOBILE BOTTOM ACTION BAR
+       ===================================================================== -->
+  <footer class="bg-obsidian text-slate-300 pt-14 pb-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-slate-800">
+        <div>
+          <div class="flex items-center gap-1" aria-hidden="true">
+            <span class="w-6 h-6 flex items-center justify-center rounded-md bg-crimson text-white font-display text-xs font-black">Y</span>
+            <span class="w-6 h-6 flex items-center justify-center rounded-md bg-slate-800 text-white font-display text-xs font-black border border-white/15">A</span>
+            <span class="w-6 h-6 flex items-center justify-center rounded-md bg-crimson text-white font-display text-xs font-black">S</span>
+            <span class="w-6 h-6 flex items-center justify-center rounded-md bg-slate-800 text-white font-display text-xs font-black border border-white/15">H</span>
+            <span class="ml-2 font-display text-base font-extrabold text-white tracking-wider">ENTERPRISES INDORE</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 mt-2 max-w-md">
+            PSARA Licensed, ISO Certified &amp; GeM Registered Manpower, Security, Housekeeping &amp; Mechanized Cleaning Partner in Indore (M.P.).
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-4 text-xs sm:text-sm font-semibold text-slate-300">
+          <a href="#services" class="hover:text-amber transition-colors">Services</a>
+          <a href="#showcase" class="hover:text-amber transition-colors">Showcase</a>
+          <a href="#machines" class="hover:text-amber transition-colors">Machines</a>
+          <a href="#clients" class="hover:text-amber transition-colors">Clients</a>
+          <a href="#reviews" class="hover:text-amber transition-colors">Reviews</a>
+          <a href="#inquiry" class="hover:text-amber transition-colors">Custom Quote</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; <span id="footer-year"></span> M/s. Yash Enterprises Indore. All rights reserved.</p>
+        <p>Requirement-Based &amp; Negotiable Staffing Solutions &bull; Indore (M.P.)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Action Bar: Call Now | WhatsApp | Custom Quote -->
+  <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 px-3 py-2.5 shadow-elevated">
+    <div class="grid grid-cols-3 gap-2 max-w-lg mx-auto">
+      <a href="tel:+919981688471"
+        class="flex items-center justify-center py-3 px-2 rounded-xl bg-obsidian text-white text-xs font-extrabold active:scale-95 transition-transform">
+        Call Now
+      </a>
+      <a href="https://wa.me/919981688471?text=Hello%20Yash%20Enterprises%20Indore%2C%20I%20would%20like%20to%20inquire%20about%20your%20services."
+        target="_blank" rel="noopener noreferrer"
+        class="flex items-center justify-center py-3 px-2 rounded-xl bg-emerald-600 text-white text-xs font-extrabold active:scale-95 transition-transform">
+        WhatsApp
+      </a>
+      <a href="#inquiry"
+        class="flex items-center justify-center py-3 px-2 rounded-xl bg-crimson text-white text-xs font-extrabold shadow-crimson-glow active:scale-95 transition-transform">
+        Custom Quote
+      </a>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-20 lg:bottom-6 right-5 z-50 hidden items-center px-5 py-3 rounded-xl bg-obsidian text-white border border-white/15 text-sm font-bold shadow-elevated">
+    <span id="toast-text">Done!</span>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: Interactive Directory, Gallery Fallbacks, Machines,
+       Clients, FAQ Accordion, Multi-Channel Inquiry & Toast
+       ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Dynamic Footer Year
+      const yearEl = document.getElementById('footer-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      /* -------------------------------------------------------------------
+         TOAST HELPER
+         ------------------------------------------------------------------- */
+      let toastTimer;
+      const toastEl = document.getElementById('toast');
+      const toastText = document.getElementById('toast-text');
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toastEl.classList.remove('hidden');
+        toastEl.classList.add('flex');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.add('hidden');
+          toastEl.classList.remove('flex');
+        }, 3200);
+      }
+
+      /* -------------------------------------------------------------------
+         1. MOBILE MENU TOGGLE
+         ------------------------------------------------------------------- */
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('menu-open-icon');
+      const closeIcon = document.getElementById('menu-close-icon');
+
+      function setMobileMenu(open) {
+        mobileMenu.classList.toggle('hidden', !open);
+        openIcon.classList.toggle('hidden', open);
+        closeIcon.classList.toggle('hidden', !open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+      }
+
+      mobileMenuBtn.addEventListener('click', () => {
+        setMobileMenu(mobileMenu.classList.contains('hidden'));
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+
+      /* -------------------------------------------------------------------
+         2. INTERACTIVE SERVICES DIRECTORY (NO PRICES — NEGOTIABLE)
+         ------------------------------------------------------------------- */
+      const servicesData = [
+        {
+          title: 'Armed Gunmen (Licensed)',
+          category: 'Security & Bouncers',
+          desc: 'PSARA-compliant armed guards with valid weapon licenses for banks, cash vans, showrooms & high-security sites.'
+        },
+        {
+          title: 'Unarmed Guards (Male/Female)',
+          category: 'Security & Bouncers',
+          desc: 'Disciplined, police-verified 24/7 security guards and lady guards trained in access control, visitor logs & fire safety.'
+        },
+        {
+          title: 'Event Bouncers & Dog Squad',
+          category: 'Security & Bouncers',
+          desc: 'Physically fit male & female bouncers, trained dog squads, and metal detector screening for VIP events & crowd control.'
+        },
+        {
+          title: 'Housekeepers & Utility Staff',
+          category: 'Housekeeping & Manpower',
+          desc: 'Trained male & female housekeepers, utility staff, office peons, and washroom attendants for commercial & corporate premises.'
+        },
+        {
+          title: 'Industrial Labour, Loaders & Pickers',
+          category: 'Housekeeping & Manpower',
+          desc: 'Skilled, semi-skilled, and unskilled industrial manpower, warehouse pickers, loaders, and maintenance support staff.'
+        },
+        {
+          title: 'Valet & Regular Drivers',
+          category: 'Housekeeping & Manpower',
+          desc: 'Uniformed, licensed valet parking drivers for hotels, hospitals & events, plus verified regular corporate drivers.'
+        },
+        {
+          title: 'Hospital Staff (Ward, OT & ICU)',
+          category: 'Hospital & Hotel',
+          desc: 'Experienced Ward Boys, Ward Ladies, OT Staff, and ICU support personnel trained in strict hospital hygiene protocols.'
+        },
+        {
+          title: 'Hotel, Pantry & Residence Staff',
+          category: 'Hospital & Hotel',
+          desc: 'Hotel staff, dish-washers, pantry helpers, monthly car washers, and reliable 12/24-hour residence staff (Male/Female).'
+        },
+        {
+          title: 'Horticultural & Mali Team',
+          category: 'Horticulture',
+          desc: 'Dedicated male & female gardeners, Senior & Junior Mali, garden labour, and supervisors for societies & corporate lawns.'
+        }
+      ];
+
+      const servicesGrid = document.getElementById('services-grid');
+      const serviceFilterBtns = document.querySelectorAll('.service-filter-btn');
+      const formServiceSelect = document.getElementById('f-service');
+
+      function renderServices(filter = 'All') {
+        const list = filter === 'All' ? servicesData : servicesData.filter(s => s.category === filter);
+        servicesGrid.innerHTML = list.map(s => `
+          <article class="bg-slateLight rounded-2xl p-6 border border-slate-200 shadow-card hover:border-crimson/40 hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <span class="inline-block px-3 py-1 rounded-full bg-crimson/10 text-crimson text-xs font-extrabold">${s.category}</span>
+                <span class="inline-block px-2.5 py-1 rounded-full bg-amber/15 text-obsidian text-[11px] font-bold">Flexible Shifts &bull; Negotiable</span>
+              </div>
+              <h3 class="font-display text-lg font-extrabold text-obsidian mt-3.5">${s.title}</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">${s.desc}</p>
+            </div>
+            <div class="pt-5 mt-5 border-t border-slate-200/80">
+              <button type="button" data-service-name="${s.title}"
+                class="select-inquiry-btn w-full py-2.5 px-4 rounded-xl bg-obsidian text-white text-xs font-extrabold uppercase tracking-wider hover:bg-crimson transition-colors">
+                Select for Inquiry &rarr;
+              </button>
+            </div>
+          </article>
+        `).join('');
+
+        document.querySelectorAll('.select-inquiry-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const name = btn.getAttribute('data-service-name');
+            formServiceSelect.value = name;
+            document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' });
+            showToast(`Selected "${name}" for custom quote`);
+          });
+        });
+      }
+
+      serviceFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          serviceFilterBtns.forEach(b => {
+            b.classList.remove('bg-crimson', 'text-white', 'shadow-crimson-glow');
+            b.classList.add('bg-slateLight', 'text-slate-700', 'border', 'border-slate-200');
+          });
+          btn.classList.remove('bg-slateLight', 'text-slate-700', 'border', 'border-slate-200');
+          btn.classList.add('bg-crimson', 'text-white', 'shadow-crimson-glow');
+          renderServices(btn.getAttribute('data-service-filter'));
+        });
+      });
+
+      renderServices('All');
+
+      /* -------------------------------------------------------------------
+         3. VISUAL OPERATIONS SHOWCASE GALLERY (WITH CUSTOM SVG FALLBACKS)
+         ------------------------------------------------------------------- */
+      const galleryItems = [
+        {
+          src: './images/security-guards.png',
+          category: 'Security Division',
+          title: 'Trained Security Guards & Gunmen',
+          caption: 'PSARA-licensed male & female guards and licensed armed gunmen for 24/7 site protection.',
+          accent: 'from-obsidian via-slate-900 to-crimson/80',
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z"/>'
+        },
+        {
+          src: './images/bouncers.png',
+          category: 'VIP & Event Security',
+          title: 'VIP Event Bouncers & Crowd Control',
+          caption: 'Alert, physically fit male & female bouncers trained in VIP protocol and mob handling.',
+          accent: 'from-slate-950 via-obsidian to-amber/60',
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>'
+        },
+        {
+          src: './images/housekeeping-team.png',
+          category: 'Facility Management',
+          title: 'Uniformed Housekeeping & Hospital Staff',
+          caption: 'Trained ward boys, ward ladies, OT/ICU support, and corporate housekeepers in crisp uniforms.',
+          accent: 'from-obsidian via-blue-950 to-crimson/70',
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>'
+        },
+        {
+          src: './images/scrubber-sweeper-machines.png',
+          category: 'Roots Cleaning Fleet',
+          title: 'Industrial Scrubber Driers & Ride-On Sweepers',
+          caption: 'High-output RootsScrub & Rhino ride-on machines for factories, malls, hospitals & townships.',
+          accent: 'from-crimson/90 via-obsidian to-slate-900',
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><circle cx="12" cy="12" r="3" stroke-width="1.8"/>'
+        },
+        {
+          src: './images/vacuum-janitorial-kit.png',
+          category: 'Janitorial & Chemicals',
+          title: 'Backpack Vacuums, Trolleys & Chemicals',
+          caption: 'RootsVac Bp5, single-disc polishers, hygiene trolleys, color-coded pads & certified chemicals.',
+          accent: 'from-obsidian via-slate-800 to-amber/70',
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>'
+        },
+        {
+          src: './images/horticulture-team.png',
+          category: 'Horticulture Division',
+          title: 'Horticulture, Mali & Campus Landscaping',
+          caption: 'Experienced Sr. & Jr. Mali, gardeners, and supervisors for societies, schools & corporate lawns.',
+          accent: 'from-emerald-950 via-obsidian to-emerald-800/80',
+          icon: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 21v-8m0 0C12 8.5 8.5 5 4 5c0 4.5 3.5 8 8 8zm0 0c0-4.5 3.5-8 8-8 0 4.5-3.5 8-8 8z"/>'
+        }
+      ];
+
+      window.handleGalleryError = function (imgEl, idx) {
+        const item = galleryItems[idx];
+        const parent = imgEl.parentElement;
+        imgEl.style.display = 'none';
+        const fallback = document.createElement('div');
+        fallback.className = `w-full h-full bg-gradient-to-br ${item.accent} flex flex-col items-center justify-center p-6 text-center text-white`;
+        fallback.innerHTML = `
+          <div class="w-14 h-14 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center mb-3 text-amber shadow-md">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">${item.icon}</svg>
+          </div>
+          <p class="font-display text-sm font-extrabold tracking-wide text-white">${item.title}</p>
+          <p class="text-[11px] text-slate-300 mt-1">Yash Enterprises Indore</p>
+        `;
+        parent.insertBefore(fallback, parent.firstChild);
+      };
+
+      const galleryGrid = document.getElementById('gallery-grid');
+      galleryGrid.innerHTML = galleryItems.map((item, idx) => `
+        <article class="group bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-card hover:shadow-elevated transition-all duration-300 flex flex-col">
+          <div class="relative h-56 sm:h-60 overflow-hidden bg-obsidian">
+            <img src="${item.src}" alt="${item.title}" loading="lazy"
+              onerror="handleGalleryError(this, ${idx})"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-obsidian/85 backdrop-blur-md text-amber text-[11px] font-extrabold uppercase tracking-wider border border-white/15">
+              ${item.category}
+            </span>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display text-lg font-extrabold text-obsidian leading-snug">${item.title}</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">${item.caption}</p>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      /* -------------------------------------------------------------------
+         4. MECHANIZED CLEANING MACHINES & JANITORIAL CATALOG
+         ------------------------------------------------------------------- */
+      const machinesData = [
+        // Scrubber Driers
+        { name: 'Roots Wizzard Series', cat: 'Scrubber Driers', spec: 'Up to 450 m²/hr • AC & DC', desc: 'Mini floor scrubbing machine with adjustable brush pressure; battery variant washes, scrubs & dries in a single pass.' },
+        { name: 'RootsScrub E 4043', cat: 'Scrubber Driers', spec: 'Up to 1,720 m²/hr • Antibacterial Tank', desc: 'Walk-behind scrubber drier with enhanced roto-mould antibacterial tank and low running cost.' },
+        { name: 'RootsScrub E-Series & B-Series', cat: 'Scrubber Driers', spec: 'Up to 2,000 m²/hr • AC / Battery', desc: 'Compact, manoeuvrable modular models (E4545, E4550, E6050 / B4545, B4550, B6050).' },
+        { name: 'RootsScrub E/B 6060', cat: 'Scrubber Driers', spec: 'Up to 2,400 m²/hr • Twin Brush', desc: 'High-performance wet cleaning for medium & large areas with antibacterial roto-mould tank.' },
+        { name: 'RootsScrub RB 650/750/850', cat: 'Scrubber Driers', spec: 'Up to 5,525 m²/hr • Ride-On', desc: 'Standard & Premium battery ride-on scrubber driers built even for lifts and narrow corridors.' },
+        { name: 'RootsScrub RB 800/950', cat: 'Scrubber Driers', spec: 'Up to 6,175 m²/hr • Twin Plate Brushes', desc: 'Heavy-duty ride-on scrubber drier with optional pre-sweep attachment & stainless steel variant.' },
+        // Industrial Sweepers
+        { name: 'Roots Flipper +', cat: 'Industrial Sweepers', spec: 'Up to 2,600 m²/hr • Walk-Behind', desc: 'Lightweight manual sweeper with self-contained dirt hopper for fine & large dust particles.' },
+        { name: 'Roots Sweep B 70', cat: 'Industrial Sweepers', spec: 'Up to 3,525 m²/hr • Battery Suction', desc: 'Overhead-principle suction sweeper with large side brush for corners and debris flap.' },
+        { name: 'Roots Sweep RB 100 & RB 120', cat: 'Industrial Sweepers', spec: '6,500 – 12,400 m²/hr • Battery Ride-On', desc: 'Quiet electric ride-on sweepers with wide sweeping path and large continuous hopper.' },
+        { name: 'Rhino RD180 & RD260', cat: 'Industrial Sweepers', spec: 'Up to 19,425 m²/hr • Heavy-Duty', desc: 'Diesel/power ride-on sweepers with superior air-purge filter cleaning for harsh industrial sites.' },
+        { name: 'Roots RSB6000 & Macro M40/60', cat: 'Industrial Sweepers', spec: '4–6 m³ Hopper • City Sweepers', desc: 'Truck-mounted & mechanical-suction sweepers for municipalities, townships & manufacturing units.' },
+        { name: 'Airport Runway Sweeper', cat: 'Industrial Sweepers', spec: 'RS-RW6000E/9500E • Up to 40 km/h', desc: 'Regenerative air-blast & suction runway sweeper removing FOD, metal screws & sand in wet or dry conditions.' },
+        // Vacuums & Single Disc
+        { name: 'RootsVac Bp5 & RocketVac XP', cat: 'Vacuums & Single Disc', spec: '5L Tank / 4.2 kg Ultra-Light', desc: 'Low-noise, high-suction backpack vacuums engineered for maximum operator productivity.' },
+        { name: 'Escalator Cleaner', cat: 'Vacuums & Single Disc', spec: '500 mm Working Width', desc: 'Compact escalator/travelator cleaner with cylindrical brushes for deep grout cleaning.' },
+        { name: 'RootsScrub SD430 & HD430', cat: 'Vacuums & Single Disc', spec: '165–175 rpm • 1100W Heavy-Duty', desc: 'Single-disc machines for scrubbing, polishing, stripping & carpet shampooing.' },
+        { name: 'Orbis Duo 200/400 & UHS1500', cat: 'Vacuums & Single Disc', spec: '200/400 rpm & 1500 rpm Burnisher', desc: 'Rotary hard-floor polishers and ultra-high-speed burnishers for mirror-gloss finishes.' },
+        { name: 'Combi-5 & Scrubby', cat: 'Vacuums & Single Disc', spec: 'Handheld • <3 kg Cordless Option', desc: 'Handheld scrubbers for staircases, walls, narrow corners, marble, wood & fitted carpets.' },
+        { name: 'ML5 Steam Cleaner', cat: 'Vacuums & Single Disc', spec: '100% Chemical-Free Sanitization', desc: 'Eco-friendly high-pressure steam generator for deep sanitization without chemicals.' },
+        // Janitorial & Chemicals
+        { name: 'Hygiene Trolleys & Wringers', cat: 'Janitorial & Chemicals', spec: 'Multi-Bucket Commercial Systems', desc: 'Heavy-duty janitorial trolleys, mop wringers, wet/dry mops, wipers & cloth/feather dusters.' },
+        { name: 'Supervac 23L & Color-Coded Pads', cat: 'Janitorial & Chemicals', spec: '23L Vacuum + 4 Pad Grades', desc: 'Supervac 23L plastic vacuum paired with Black Stripping, Green Scrubbing, Red Buffing & White Polishing pads.' },
+        { name: 'Standard Safety Gear & Chemicals', cat: 'Janitorial & Chemicals', spec: 'PPE + Certified Cleaning Chemicals', desc: 'Face masks, gloves, aprons, safety shoes, caution signs, and standardized floor, glass, toilet & antiseptic cleaners.' }
+      ];
+
+      const machinesGrid = document.getElementById('machines-grid');
+      const machineFilterBtns = document.querySelectorAll('.machine-filter-btn');
+
+      function renderMachines(filter = 'Scrubber Driers') {
+        const list = machinesData.filter(m => m.cat === filter);
+        machinesGrid.innerHTML = list.map(m => `
+          <article class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 hover:border-amber/50 transition-all flex flex-col justify-between">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber">${m.cat}</span>
+              <h3 class="font-display text-base sm:text-lg font-extrabold text-white mt-1.5">${m.name}</h3>
+              <p class="inline-block mt-2 px-2.5 py-1 rounded-lg bg-crimson/25 text-rose-200 text-xs font-bold">${m.spec}</p>
+              <p class="text-xs sm:text-sm text-slate-300 mt-3 leading-relaxed">${m.desc}</p>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      machineFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          machineFilterBtns.forEach(b => {
+            b.classList.remove('bg-amber', 'text-obsidian', 'shadow-md');
+            b.classList.add('bg-white/10', 'text-slate-200', 'border', 'border-white/15');
+          });
+          btn.classList.remove('bg-white/10', 'text-slate-200', 'border', 'border-white/15');
+          btn.classList.add('bg-amber', 'text-obsidian', 'shadow-md');
+          renderMachines(btn.getAttribute('data-machine-filter'));
+        });
+      });
+
+      renderMachines('Scrubber Driers');
+
+      /* -------------------------------------------------------------------
+         5. TRUSTED CLIENT PORTFOLIO
+         ------------------------------------------------------------------- */
+      const clientsList = [
+        // Hospitals
+        { name: 'CHL Hospital Indore', cat: 'Hospitals' },
+        { name: "Dr. Agarwal's Eye Hospital (All M.P.)", cat: 'Hospitals' },
+        { name: 'Indore Cancer Hospital', cat: 'Hospitals' },
+        { name: 'Indore Trauma Hospital', cat: 'Hospitals' },
+        { name: 'Suyash Hospital', cat: 'Hospitals' },
+        { name: 'Life Line Hospital', cat: 'Hospitals' },
+        { name: 'Charak Hospital', cat: 'Hospitals' },
+        { name: 'Ankur Hospital', cat: 'Hospitals' },
+        { name: 'DNS Hospital', cat: 'Hospitals' },
+        { name: 'Indore Spine Centre', cat: 'Hospitals' },
+        { name: 'Vinayak Netralaya', cat: 'Hospitals' },
+        { name: 'Narayani Hospitals', cat: 'Hospitals' },
+        { name: 'SNS Hospitals', cat: 'Hospitals' },
+        // Corporates & Auto
+        { name: 'Patel Motors (Indore/Ratlam/Neemuch)', cat: 'Corporates & Auto' },
+        { name: 'MG Car (Indore & Ratlam)', cat: 'Corporates & Auto' },
+        { name: 'Nissan Car Indore', cat: 'Corporates & Auto' },
+        { name: 'Volkswagen Car City Showroom', cat: 'Corporates & Auto' },
+        { name: 'E-Vitamins Consulting Pvt. Ltd.', cat: 'Corporates & Auto' },
+        { name: 'Hindustan Equipments Pvt. Ltd.', cat: 'Corporates & Auto' },
+        { name: 'To Solutions Tech Pvt. Ltd.', cat: 'Corporates & Auto' },
+        { name: 'Shivam Oils', cat: 'Corporates & Auto' },
+        { name: 'SM Food Pvt. Ltd.', cat: 'Corporates & Auto' },
+        { name: 'Vayu Pvt. Ltd.', cat: 'Corporates & Auto' },
+        // Schools & Colleges
+        { name: 'Acropolis College Mangalia Indore', cat: 'Schools & Colleges' },
+        { name: 'Queens College Indore (QCI)', cat: 'Schools & Colleges' },
+        { name: 'Vikrant College Mhow', cat: 'Schools & Colleges' },
+        { name: 'Gurusharan Public School Indore', cat: 'Schools & Colleges' },
+        // Hotels & Townships
+        { name: 'Tulasvana Residency', cat: 'Hotels & Townships' },
+        { name: 'Satellite Valley', cat: 'Hotels & Townships' },
+        { name: 'GS Developers Pvt. Ltd.', cat: 'Hotels & Townships' },
+        { name: 'Hotel Rang Marathi', cat: 'Hotels & Townships' },
+        { name: 'Alav Restro (Palasiya & Kesar Bagh)', cat: 'Hotels & Townships' },
+        { name: 'Hotel Care Residency', cat: 'Hotels & Townships' },
+        { name: 'Golden Leaves Hotel', cat: 'Hotels & Townships' },
+        { name: "La Pino'z Pizza Indore", cat: 'Hotels & Townships' },
+        { name: '365 Bites', cat: 'Hotels & Townships' }
+      ];
+
+      const clientsGrid = document.getElementById('clients-grid');
+      const clientFilterBtns = document.querySelectorAll('.client-filter-btn');
+
+      function renderClients(filter = 'Hospitals') {
+        const list = clientsList.filter(c => c.cat === filter);
+        clientsGrid.innerHTML = list.map(c => `
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-slateLight border border-slate-200 text-sm font-bold text-obsidian">
+            <span class="w-2 h-2 rounded-full bg-crimson shrink-0"></span>
+            <span class="leading-snug">${c.name}</span>
+          </div>
+        `).join('');
+      }
+
+      clientFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          clientFilterBtns.forEach(b => {
+            b.classList.remove('bg-obsidian', 'text-white', 'shadow-sm');
+            b.classList.add('bg-slateLight', 'text-slate-700', 'border', 'border-slate-200');
+          });
+          btn.classList.remove('bg-slateLight', 'text-slate-700', 'border', 'border-slate-200');
+          btn.classList.add('bg-obsidian', 'text-white', 'shadow-sm');
+          renderClients(btn.getAttribute('data-client-filter'));
+        });
+      });
+
+      renderClients('Hospitals');
+
+      /* -------------------------------------------------------------------
+         6. REQUIREMENT-BASED INQUIRY FORM (WHATSAPP / SMS / EMAIL)
+         ------------------------------------------------------------------- */
+      function validateAndBuildMessage() {
+        const name = document.getElementById('f-name').value.trim();
+        const company = document.getElementById('f-company').value.trim();
+        const phone = document.getElementById('f-phone').value.trim();
+        const facility = document.getElementById('f-facility').value;
+        const service = document.getElementById('f-service').value;
+        const staff = document.getElementById('f-staff').value;
+        const shift = document.getElementById('f-shift').value;
+        const location = document.getElementById('f-location').value.trim() || 'Indore (M.P.)';
+        const notes = document.getElementById('f-notes').value.trim();
+
+        const errName = document.getElementById('err-name');
+        const errCompany = document.getElementById('err-company');
+        const errPhone = document.getElementById('err-phone');
+
+        errName.classList.add('hidden');
+        errCompany.classList.add('hidden');
+        errPhone.classList.add('hidden');
+
+        let valid = true;
+        if (!name) { errName.classList.remove('hidden'); valid = false; }
+        if (!company) { errCompany.classList.remove('hidden'); valid = false; }
+        if (phone.replace(/\D/g, '').length < 10) { errPhone.classList.remove('hidden'); valid = false; }
+        if (!valid) {
+          showToast('Please fill in the required contact fields.');
+          return null;
+        }
+
+        const lines = [
+          'Hello Yash Enterprises Indore, I would like a custom requirement-based quote:',
+          `• Contact Person: ${name}`,
+          `• Company / Site: ${company}`,
+          `• Phone: ${phone}`,
+          `• Facility Type: ${facility}`,
+          `• Service Required: ${service}`,
+          `• Approx. Staff: ${staff}`,
+          `• Shift Type: ${shift}`,
+          `• Location: ${location}`
+        ];
+        if (notes) lines.push(`• Additional Notes: ${notes}`);
+        return lines.join('\n');
+      }
+
+      document.getElementById('btn-send-whatsapp').addEventListener('click', () => {
+        const msg = validateAndBuildMessage();
+        if (!msg) return;
+        window.open(`https://wa.me/919981688471?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+        showToast('Opening WhatsApp with your requirement details...');
+      });
+
+      document.getElementById('btn-send-sms').addEventListener('click', () => {
+        const msg = validateAndBuildMessage();
+        if (!msg) return;
+        window.location.href = `sms:+919981688471?body=${encodeURIComponent(msg)}`;
+        showToast('Opening SMS app with your requirement summary...');
+      });
+
+      document.getElementById('btn-send-email').addEventListener('click', () => {
+        const msg = validateAndBuildMessage();
+        if (!msg) return;
+        const subject = `Custom Staffing Inquiry — ${document.getElementById('f-company').value.trim()}`;
+        window.location.href = `mailto:yashenterprises0731@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(msg)}`;
+        showToast('Opening Email app with your inquiry...');
+      });
+
+      /* -------------------------------------------------------------------
+         7. ONE-CLICK COPY ADDRESS
+         ------------------------------------------------------------------- */
+      document.getElementById('copy-address-btn').addEventListener('click', () => {
+        const address = document.getElementById('office-address').textContent.trim();
+        try {
+          const temp = document.createElement('textarea');
+          temp.value = address;
+          temp.setAttribute('readonly', '');
+          temp.style.position = 'absolute';
+          temp.style.left = '-9999px';
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+          showToast('Indore office address copied!');
+        } catch (err) {
+          showToast('Please copy the address manually.');
+        }
+      });
+
+      /* -------------------------------------------------------------------
+         8. FAQ ACCORDION
+         ------------------------------------------------------------------- */
+      const faqs = [
+        {
+          q: 'How are contract rates decided?',
+          a: 'All contracts are 100% requirement-based and negotiable, structured transparently as per Madhya Pradesh Government minimum wage norms, shift hours, headcount, and compliance needs.'
+        },
+        {
+          q: 'Are all deployed staff police-verified?',
+          a: 'Yes. We provide complete staff documentation including identity proof, photographs, and local police antecedent verification prior to deployment.'
+        },
+        {
+          q: 'Do you provide replacement or relieving staff?',
+          a: 'Yes. Our 24/7 Field Supervision Team ensures uninterrupted post coverage and arranges immediate replacement or relieving staff whenever required.'
+        },
+        {
+          q: 'Do you also supply mechanized cleaning machines and chemicals?',
+          a: 'Yes. We can deploy industrial Roots scrubber driers, ride-on sweepers, backpack vacuums, steam cleaners, hygiene trolleys, safety gear, and certified cleaning chemicals as part of your facility contract.'
+        },
+        {
+          q: 'How fast can staff deployment start in Indore?',
+          a: 'Following a quick site requirement discussion and agreement on terms, standard security, housekeeping, or event bouncer deployments can begin within 24 to 72 hours.'
+        }
+      ];
+
+      const faqList = document.getElementById('faq-list');
+      faqList.innerHTML = faqs.map((item, idx) => `
+        <div class="rounded-2xl border border-slate-200 bg-slateLight overflow-hidden">
+          <button type="button" data-faq-idx="${idx}" aria-expanded="${idx === 0 ? 'true' : 'false'}"
+            class="faq-toggle w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-display font-bold text-sm sm:text-base text-obsidian hover:bg-slate-100 transition-colors">
+            <span>${item.q}</span>
+            <span class="faq-icon text-crimson font-black text-lg shrink-0">${idx === 0 ? '−' : '+'}</span>
+          </button>
+          <div class="faq-panel ${idx === 0 ? '' : 'hidden'} px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3 bg-white">
+            ${item.a}
+          </div>
+        </div>
+      `).join('');
+
+      document.querySelectorAll('.faq-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const panel = btn.nextElementSibling;
+          const icon = btn.querySelector('.faq-icon');
+          const isOpen = !panel.classList.contains('hidden');
+          panel.classList.toggle('hidden', isOpen);
+          btn.setAttribute('aria-expanded', String(!isOpen));
+          icon.textContent = isOpen ? '+' : '−';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
